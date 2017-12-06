@@ -1,0 +1,23 @@
+ASVirtualPC can be translated. To translate, open translate.json and edit.
+
+== How to Add a New Language ==
+The JSON is like:<code>
+{
+  "ja": {
+    "SEEYOU": "\nさようなら!",
+    "ASVPC": "AS Virtual PC"
+  }
+}
+</code>
+
+To add, make a new object named as the language code you're making.
+
+'''English is not needed, the default language and included in the source file! '''
+
+== How to Add a new translation ==
+If the key exists, change the value. If not, make a key(see the source,tr()) and value.
+
+== How to Use the Translation ==
+* Import tr from tr.py
+* Use tr(key,default)
+* Default should be written in English.
