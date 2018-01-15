@@ -1,0 +1,25 @@
+== Version 1.4, Current ==
+* Added "brainduck" Programming Language! Type "brainduck".<br>It is using @Kenny2github 's brainfuck-fuck. Close: Ctrl+C
+
+== Version 1.3 ==
+* Added Number Game! Type "witn".
+
+== Version 1.2 ==
+* Added dice! Type "dice".
+
+== Version 1.11 ==
+* Added Logo! (svg) See [[ASVirtualPC Logo]].
+
+== Version 1.1 ==
+* Translation System has been updated.
+
+== Version 1.0.2 ==
+* Minor fix.
+
+== Version 1.0.1 ==
+* Supporting for user modules.
+
+== Version 1.0 ==
+* First version.
+
+__NOTOC__
