@@ -1,4 +1,7 @@
-== Version 1.4, Current ==
+== Version 1.5,Current ==
+* Added "pypiano" and "sysinfo".
+
+== Version 1.4 ==
 * Added "brainduck" Programming Language! Type "brainduck".<br>It is using @Kenny2github 's brainfuck-fuck. Close: Ctrl+C
 
 == Version 1.3 ==
